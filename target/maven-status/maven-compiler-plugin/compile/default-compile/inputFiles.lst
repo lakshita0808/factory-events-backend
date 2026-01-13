@@ -1,0 +1,11 @@
+/Users/lakshitajawandhiya/Desktop/project1/factory-backend/src/main/java/com/example/factory/dto/IngestResult.java
+/Users/lakshitajawandhiya/Desktop/project1/factory-backend/src/main/java/com/example/factory/controller/EventController.java
+/Users/lakshitajawandhiya/Desktop/project1/factory-backend/src/main/java/com/example/factory/dto/StatsResponse.java
+/Users/lakshitajawandhiya/Desktop/project1/factory-backend/src/main/java/com/example/factory/store/EventStore.java
+/Users/lakshitajawandhiya/Desktop/project1/factory-backend/src/main/java/com/example/factory/dto/BatchIngestResponse.java
+/Users/lakshitajawandhiya/Desktop/project1/factory-backend/src/main/java/com/example/factory/dto/TopDefectLinesResponse.java
+/Users/lakshitajawandhiya/Desktop/project1/factory-backend/src/main/java/com/example/factory/model/EventRecord.java
+/Users/lakshitajawandhiya/Desktop/project1/factory-backend/src/main/java/com/example/factory/model/Event.java
+/Users/lakshitajawandhiya/Desktop/project1/factory-backend/src/main/java/com/example/factory/service/EventService.java
+/Users/lakshitajawandhiya/Desktop/project1/factory-backend/src/main/java/com/example/factory/controller/StatsController.java
+/Users/lakshitajawandhiya/Desktop/project1/factory-backend/src/main/java/com/example/factory/FactoryBackendApplication.java
